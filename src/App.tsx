@@ -1,10 +1,12 @@
+import { RouterProvider } from 'react-router'
 import './App.css'
-import { Button } from './components/ui/button'
+import { router } from './App.router'
+
 
 function App() {
-  return <>
-    <Button>button test</Button>
-  </>
+  return <div className='w-screen h-screen max-w-[1440px] mx-auto'>
+    <RouterProvider router={router}/>
+  </div>
 }
 
 export default App

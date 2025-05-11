@@ -7,8 +7,9 @@ import { InventoryRoutes } from "@/features/inventory/inventory.routes";
 import { Order } from "@/features/order/Order";
 import { OrderRoutes } from "@/features/order/order.routes";
 import { Product } from "@/features/product/Product";
-import { Dashboard } from "@/features/dashboard/dashboard";
 import { DashboardRoutes } from "@/features/dashboard/dashboard.routes";
+import { changeDocTitle } from "@/utils/changeDocTitle";
+import { Dashboard } from "@/features/dashboard/Dashboard";
 
 export const LayoutRoutes: RouteObject[] = [
     {
@@ -29,23 +30,43 @@ export const LayoutRoutes: RouteObject[] = [
             },
             {
                 path: 'dash',
+                loader: () => changeDocTitle('App | Dashboard'),
                 Component: Dashboard,
-                children: DashboardRoutes
+                children: DashboardRoutes,
+                handle: {
+                    title: 'Dashboard',
+                    description: 'lorem ipsum dolor sit amet'
+                },
             },
             {
                 path: 'product',
+                loader: () => changeDocTitle('App | Product'),
+                handle: {
+                    title: 'Product',
+                    description: 'lorem ipsum dolor sit amet'
+                },
                 Component: Product,
                 children: ProductRoutes
             },
             {
                 path: 'inventory',
                 Component: Inventory,
-                children: InventoryRoutes
+                loader: () => changeDocTitle('App | Inventory'),
+                children: InventoryRoutes,
+                handle: {
+                    title: 'Inventory',
+                    description: 'lorem ipsum dolor sit amet'
+                },
             },
             {
                 path: 'order',
+                loader: () => changeDocTitle('App | Order'),
                 Component: Order,
-                children: OrderRoutes
+                children: OrderRoutes,
+                handle: {
+                    title: 'Order',
+                    description: 'lorem ipsum dolor sit amet'
+                },
             }
         ]
     }

@@ -1,4 +1,5 @@
 import { FaRegUser } from "react-icons/fa";
+import { Switch } from "@/components/ui/switch"
 
 import {
   DropdownMenu,
@@ -13,13 +14,17 @@ import {
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { useTheme } from "@/layout/hooks/useTheme";
+import { Label } from "@radix-ui/react-label";
 
 export function HeaderProfileMenu() {
+  const {theme, setTheme } = useTheme()
+
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <div className="flex items-center gap-1 border border-transparent hover:border-muted-foreground py-1 px-2 rounded cursor-pointer mx-3">
-              <div className="border p-2 bg-primary text-white rounded-full">
+        <div className="flex items-center gap-2 border border-transparent hover:border-muted-foreground py-1 px-2 rounded cursor-pointer mx-2">
+              <div className="border p-2 bg-primary text-primary-foreground rounded-full">
                   <FaRegUser className="text-xl" />
               </div>
               <div className="flex flex-col">
@@ -44,7 +49,10 @@ export function HeaderProfileMenu() {
               </DropdownMenuSubContent>
             </DropdownMenuPortal>
           </DropdownMenuSub>
-          <DropdownMenuItem>New Team</DropdownMenuItem>
+          <DropdownMenuItem className="flex items-center justify-between">
+            <Label className="flex-1" htmlFor="darkMode">Dark Theme</Label>
+            <Switch id="darkMode" checked={theme == 'dark'} onCheckedChange={() => setTheme(theme == 'dark'?'light':'dark')} />
+          </DropdownMenuItem>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
         <DropdownMenuItem>

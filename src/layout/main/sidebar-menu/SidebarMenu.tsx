@@ -8,6 +8,7 @@ import { MdOutlineInventory2 } from "react-icons/md";
 import { BiHelpCircle } from "react-icons/bi";
 import { NavLink, useLocation } from "react-router"
 import { MenuItemProps, SidebarMenuItem } from "./components/SidebarMenuItem";
+import { isLinkActive } from "@/utils/isLinkActive";
 
 const menuITemsTop: MenuItemProps[] = [
     {
@@ -42,14 +43,8 @@ const menuItemsBottom: MenuItemProps[] = [
     }
 ]
 
-
 export function SidebarMenu () {
-    const location = useLocation()
-    const isLinkActive = (path: string) => {
-        const pathname = location.pathname.split('/')
-        return pathname.includes(path)
-    }
-    console.log('render', location.pathname)
+    const urlPath = useLocation().pathname
 
     return <div className="w-full h-full flex flex-col gap-1.5">
         <div className="border-b h-15 flex gap-2 items-center w-full">
@@ -61,23 +56,23 @@ export function SidebarMenu () {
             <div className="flex flex-col gap-2 text-md text-muted-foreground">
                 {menuITemsTop.map(item => {
                     if(item.path) return <NavLink to={item.path}>
-                        <SidebarMenuItem isActive={isLinkActive(item.path)} key={item.path} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel}/>
+                        <SidebarMenuItem isActive={isLinkActive(item.path, urlPath)} key={item.path} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel + ' hidden lg:block'}/>
                     </NavLink>
-                    else return <SidebarMenuItem key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel}/>
+                    else return <SidebarMenuItem key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel + ' hidden lg:block'}/>
                 })}
             </div>
             <div className="space-y-1 text-md text-muted-foreground">
                 {menuItemsBottom.map(item => {
                     if(item.path) return <NavLink to={item.path}>
-                        <SidebarMenuItem isActive={item.isActive} key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel}/>
+                        <SidebarMenuItem isActive={isLinkActive(item.path, urlPath)} key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel + ' hidden lg:block'}/>
                     </NavLink>
-                    else return <SidebarMenuItem isActive={item.isActive} key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel}/>
+                    else return <SidebarMenuItem isActive={item.isActive} key={item.label} icon={item.icon} label={item.label} classNameLabel={item.classNameLabel + ' hidden lg:block'}/>
                 })}
             </div>
         </div>
 
         <div className="border-t py-1.5 text-md text-muted-foreground">
-            <SidebarMenuItem icon={<TbLogout className="size-5"/>} label='Log Out' classNameLabel='text-primary hidden lg:block'/>
+            <SidebarMenuItem icon={<TbLogout className="size-5"/>} label='Log Out' classNameLabel='text-primary hidden lg:block  hidden'/>
             <span className="px-3 font-light text-sm hidden lg:block">v1.2.0 Pro</span>
         </div>
     </div>

@@ -19,6 +19,7 @@ import { Label } from "@radix-ui/react-label";
 
 export function HeaderProfileMenu() {
   const {theme, setTheme } = useTheme()
+  console.log('render')
 
   return (
     <DropdownMenu>
@@ -50,7 +51,7 @@ export function HeaderProfileMenu() {
             </DropdownMenuPortal>
           </DropdownMenuSub>
           <DropdownMenuItem className="flex items-center justify-between">
-            <Label className="flex-1" htmlFor="darkMode">Dark Theme</Label>
+            <Label className="flex-1 leading-5" htmlFor="darkMode">Dark Theme</Label>
             <Switch id="darkMode" checked={theme == 'dark'} onCheckedChange={() => setTheme(theme == 'dark'?'light':'dark')} />
           </DropdownMenuItem>
         </DropdownMenuGroup>

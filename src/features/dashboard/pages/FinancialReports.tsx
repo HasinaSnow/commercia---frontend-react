@@ -4,7 +4,7 @@ import { CardExpensesChart } from "./components/CardExpensesChart";
 import { CardFinancialChart } from "./components/CardFinancialChart";
 import { CardTransactionTable } from "./components/CardTransactionTable";
 
-export function Overview() {
+export function FinancialReports() {
     const kpisData: CardKPIProps[] = [
         {
             title: 'Total Revenus',

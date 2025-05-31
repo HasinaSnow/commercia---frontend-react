@@ -11,12 +11,12 @@ const dashMenuItems: MenuItemProps[] = [
     {
         // icon: <FiBox className="size-5"/>,
         label: 'Sale reports',
-        path: 'sale-reports'
+        path: 'sales-reports'
     },
     {
         // icon: <MdOutlineInventory2 className="size-5"/>,
         label: 'Stock reports',
-        path: 'stock-reports'
+        path: 'stocks-reports'
     }
 ]
 

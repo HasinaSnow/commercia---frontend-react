@@ -37,7 +37,7 @@ export function CardAssetsChart({className, ...props}: React.ComponentProps<"div
     return (
         <Card {...props} className={className + " bg-transparent flex flex-col"}>
             <CardHeader className="pb-0">
-                <CardTitle>Radial Chart - Stacked</CardTitle>
+                <CardTitle>Assets Reports</CardTitle>
                 <CardDescription>January - June 2024</CardDescription>
             </CardHeader>
             <CardContent className="flex-1 min-h-0 items-center pb-0">

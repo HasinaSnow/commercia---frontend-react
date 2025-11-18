@@ -12,7 +12,7 @@ import { BiDotsHorizontalRounded } from "react-icons/bi"
 
   export function CardTransactionTable({className, ...props}: React.ComponentProps<"div">) {
     return (
-        <Card {...props} className={(className || '') + " bg-transparent flex flex-col"}>
+        <Card {...props} className={(className || '') + " bg-transparent"}>
             <CardHeader className="flex justify-between items-center">
                 <div className="space-y-2">
                     <CardTitle>Table - Recent Cash flows</CardTitle>
@@ -20,7 +20,7 @@ import { BiDotsHorizontalRounded } from "react-icons/bi"
                 </div>
                 <span className="hover:bg-accent rounded p-2"><BiDotsHorizontalRounded/></span>
             </CardHeader>
-            <CardContent className="overflow-auto">
+            <CardContent className="overflow-auto min-w-0">
                 <Table>
                     <TableCaption>A list of your recent invoices.</TableCaption>
                     <TableHeader>

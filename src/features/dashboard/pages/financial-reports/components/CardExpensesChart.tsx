@@ -4,6 +4,9 @@ import { HorizontalBar } from "@/components/ui/horizontalBar";
 const chartData = [
     {label: "Market", value: 1205, percentValue: 50, color: 'var(--color-cyan-500)'},
     {label: "Taxes", value: 1205, percentValue: 42, color: 'var(--color-orange-500)'},
+    {label: "Taxes", value: 1205, percentValue: 42, color: 'var(--color-orange-500)'},
+    {label: "Taxes", value: 1205, percentValue: 42, color: 'var(--color-orange-500)'},
+    {label: "Taxes", value: 1205, percentValue: 42, color: 'var(--color-orange-500)'},
     {label: "Others", value: 1205, percentValue: 5, color: 'var(--color-blue-500)'}
 ]
 
@@ -14,7 +17,7 @@ export function CardExpensesChart({className, ...props}: React.ComponentProps<"d
                 <CardTitle>Expenses reports</CardTitle>
                 <CardDescription>January - June 2024</CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="overflow-auto">
                 <div className="w-full space-y-3">
                     {chartData.map(data => 
                         <div className="w-full flex flex-col gap-0.5">

@@ -1,7 +1,6 @@
 import { Navigate, RouteObject } from "react-router";
-import { FinancialReports } from "./pages/FinancialReports";
-import { SalesReports } from "./pages/SalesReports";
-import { StocksReports } from "./pages/StocksReports";
+import { SalesReports } from "./pages/sales-reports/SalesReports";
+import { FinancialReports } from "./pages/financial-reports/FinancialReports";
 
 export const DashboardRoutes: RouteObject[] = [
     {
@@ -15,9 +14,5 @@ export const DashboardRoutes: RouteObject[] = [
     {
         path: 'sales-reports',
         Component: SalesReports
-    },
-    {
-        path: 'stocks-reports',
-        Component: StocksReports
     }
 ]

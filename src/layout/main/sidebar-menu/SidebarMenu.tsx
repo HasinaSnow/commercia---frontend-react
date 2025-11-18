@@ -28,8 +28,8 @@ const menuITemsTop: MenuItemProps[] = [
     },
     {
         icon: <MdOutlineInventory2 className="size-5"/>,
-        label: 'Inventory',
-        path: 'inventory'
+        label: 'Stock',
+        path: 'stock'
     }
 ]
 const menuItemsBottom: MenuItemProps[] = [

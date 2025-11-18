@@ -24,11 +24,11 @@ export function HeaderProfileMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <div className="flex items-center gap-2 border border-transparent hover:border-muted-foreground py-1 px-2 rounded cursor-pointer mx-2">
+        <div className="flex items-center gap-2 border border-transparent hover:border-muted-foreground py-1 rounded cursor-pointer">
               <div className="border p-2 bg-primary text-primary-foreground rounded-full">
                   <FaRegUser className="text-xl" />
               </div>
-              <div className="flex flex-col">
+              <div className="hidden md:flex flex-col">
                   <span className="font-semibold text-md leading-5">User name</span>
                   <span className="font-light text-sm text-muted-foreground">client manager</span>
               </div>

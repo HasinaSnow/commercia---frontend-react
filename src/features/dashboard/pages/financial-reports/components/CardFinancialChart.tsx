@@ -74,7 +74,7 @@ export function CardFinancialChart({className, ...props}: React.ComponentProps<"
                         <Bar dataKey="revenue" fill="var(--color-revenue)" radius={4} />
                         <Bar dataKey="expense" fill="var(--color-expense)" radius={4} />
                         <defs>
-                            <linearGradient id="fillprofitPositive" x1="0" y1="0" x2="0" y2="1">
+                            <linearGradient id="fillProfit" x1="0" y1="0" x2="0" y2="1">
                                 <stop
                                 offset="60%"
                                 stopColor="var(--color-profit)"
@@ -90,7 +90,7 @@ export function CardFinancialChart({className, ...props}: React.ComponentProps<"
                         <Area
                             dataKey="profit"
                             type="monotone"
-                            fill="url(#fillprofitPositive)"
+                            fill="url(#fillProfit)"
                             fillOpacity={0.4}
                             stroke="var(--color-profit)"
                             stackId="a"

@@ -7,17 +7,17 @@ import { FaFileExport } from "react-icons/fa6";
 export function Dashboard() {
 
     return (
-        <div className="w-full gap-2 h-full overflow-auto justify-center items-center flex flex-col">
+        <div className=" w-full gap-2 h-full overflow-x-auto justify-center items-center flex flex-col">
             {/* dashboard header */}
             <div className="p-1 w-full flex items-center justify-between">
                 <DashNavMenu/>
                 <div className="space-x-1.5">
-                    <Button size={'sm'} variant={'outline'}><BiSliderAlt /> Filters</Button>
-                    <Button size={'sm'}><FaFileExport />Export</Button>
+                    <Button size={'sm'} variant={'outline'}><BiSliderAlt /><span className="hidden sm:block"> Filters</span></Button>
+                    <Button size={'sm'}><FaFileExport /><span className="hidden sm:block">Export</span></Button>
                 </div>
             </div>
             {/* dashboard content */}
-            <div className="flex-1 overflow-auto flex items-center justify-center w-full max-h-full">
+            <div className="flex-1 overflow-auto w-full">
                 <Outlet />
             </div>
         </div>

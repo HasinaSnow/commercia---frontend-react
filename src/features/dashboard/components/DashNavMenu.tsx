@@ -4,19 +4,12 @@ import { NavLink, useLocation } from "react-router";
 
 const dashMenuItems: MenuItemProps[] = [
     {
-        // icon: <TbLayoutDashboard className="size-5"/>,
         label: 'Financial reports',
         path: 'financial-reports',
     },
     {
-        // icon: <FiBox className="size-5"/>,
         label: 'Sales reports',
         path: 'sales-reports'
-    },
-    {
-        // icon: <MdOutlineInventory2 className="size-5"/>,
-        label: 'Stocks reports',
-        path: 'stocks-reports'
     }
 ]
 

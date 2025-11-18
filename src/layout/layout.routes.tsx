@@ -2,14 +2,14 @@ import { Auth } from "./auth/Auth";
 import { Main } from "./main/Main";
 import { Navigate, RouteObject} from "react-router";
 import { ProductRoutes } from "@/features/product/product.routes";
-import { Inventory } from "@/features/inventory/Inventory";
-import { InventoryRoutes } from "@/features/inventory/inventory.routes";
 import { Order } from "@/features/order/Order";
 import { OrderRoutes } from "@/features/order/order.routes";
 import { Product } from "@/features/product/Product";
 import { DashboardRoutes } from "@/features/dashboard/dashboard.routes";
 import { changeDocTitle } from "@/utils/changeDocTitle";
 import { Dashboard } from "@/features/dashboard/Dashboard";
+import { Stock } from "@/features/stock/Stock";
+import { StockRoutes } from "@/features/stock/stock.routes";
 
 export const LayoutRoutes: RouteObject[] = [
     {
@@ -49,12 +49,12 @@ export const LayoutRoutes: RouteObject[] = [
                 children: ProductRoutes
             },
             {
-                path: 'inventory',
-                Component: Inventory,
-                loader: () => changeDocTitle('App | Inventory'),
-                children: InventoryRoutes,
+                path: 'stock',
+                Component: Stock,
+                loader: () => changeDocTitle('App | Stock'),
+                children: StockRoutes,
                 handle: {
-                    title: 'Inventory',
+                    title: 'Stock',
                     description: 'lorem ipsum dolor sit amet'
                 },
             },

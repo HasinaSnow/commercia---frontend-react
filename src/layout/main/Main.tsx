@@ -11,7 +11,7 @@ export function Main() {
             <div className="p-1 border-b w-full">
                 <Header></Header>
             </div>
-            <div className='p-2 overflow-auto flex-1 justify-center w-full max-h-full items-center flex'>
+            <div className='p-2 overflow-auto flex-1 w-full max-h-full flex'>
                 <Outlet/>
             </div>
         </div>

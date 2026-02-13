@@ -1,22 +1,19 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { BiDotsHorizontalRounded } from "react-icons/bi";
-import {TableCell } from "@/components/ui/table";
-import { InputNumberSwitch } from "@/components/shared/InputNumberSwitch";
 import { FaSave } from "react-icons/fa";
 import { PiBuildingOffice } from "react-icons/pi";
 import { GenericDataTable } from "@/components/shared/GenericDataTable";
-import { getLevelStockProduct } from "@/features/stock/helpers/getOrderStockStatus";
 import { ProductListModal } from "./ProductListModal";
+import { TableCell } from "@/components/ui/table";
+import { InputNumberSwitch } from "@/components/shared/InputNumberSwitch";
+import { getLevelStockProduct } from "@/features/stock/helpers/getOrderStockStatus";
 
-type TVendorDetails = { id: number, productName: string, stock: number, category: string, supplier: string,  cost: number, quantity: number, amount: number}
-const orderDetailsItem: TVendorDetails[] = [
-    { id: 1, productName: "T-shirt coton", stock: 12, category: "Vêtements", quantity: 120, cost: 9.99, supplier: "TextiCo", amount: 12000 }
-]
+type TVendorDetails = { id: string, productName: string, stock: number, category: string, supplier: string,  cost: number, quantity: number, amount: number}
 
 export function VendorOrderDetails({className, ...props}: React.ComponentProps<'div'>) {
-    const handleChek = (checkList: TVendorDetails[]) => {console.log('handle checklist', checkList.length)}
-
+    const handleCheck = () => {}
+    const orderDetailsItem = [] as TVendorDetails[]
     return (
         <div {...props} className={className + " md:rounded-md flex flex-col gap-2"}>
             {/* header */}
@@ -41,7 +38,7 @@ export function VendorOrderDetails({className, ...props}: React.ComponentProps<'
                 <div className="flex-1 grid overflow-auto">
                     <GenericDataTable<TVendorDetails>
                         pagination={false}
-                        handleCheckList={handleChek}
+                        handleCheckList={handleCheck}
                         className="h-full border"
                         data={orderDetailsItem}
                         renderHeaders={() => (

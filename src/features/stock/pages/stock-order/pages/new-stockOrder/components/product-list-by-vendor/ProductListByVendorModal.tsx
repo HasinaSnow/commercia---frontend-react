@@ -2,7 +2,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogPortal, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useSelectedProduct } from "@/features/stock/hooks/useSelectedProduct";
-import { InventoryDataTable } from "@/features/stock/pages/inventory/components/InventoryDataTable";
 import { InventoryHeader } from "@/features/stock/pages/inventory/components/InventoryHeader";
 import { Plus } from "lucide-react";
 import { ProductListByVendorTable } from "./ProductListByVendorTable";
@@ -31,7 +30,7 @@ export function ProductListByVendorModal() {
                         <InventoryHeader className="w-full mx-0"/>
                         <div className="flex-1 w-full overflow-auto">
                             {/* <InventoryDataTable selectable className="w-full"/> */}
-                            <ProductListByVendorTable alreadyOrdered={}/>
+                            <ProductListByVendorTable addedList={[]}/>
                         </div>
                     </div>
                     <DialogFooter className="w-full">

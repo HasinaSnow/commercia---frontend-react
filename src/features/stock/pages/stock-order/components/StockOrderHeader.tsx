@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { StockOrderFilters } from "./StockOrderFilters";
 import { IoAdd } from "react-icons/io5";
-import { Link, NavLink } from "react-router";
+import { NavLink } from "react-router";
 
 export function StockOrderHeader() {
     return (

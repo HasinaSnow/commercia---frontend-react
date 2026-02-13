@@ -1,5 +1,5 @@
-import { TOrderStatus } from "../pages/inventory/inventoryData";
 import { orderStockStatus, TOrderStockStatus } from "../pages/stock.data";
+import { TOrderStatus } from "../stock.models";
 
 export function getOrderStatus(id: string) {
     return orderStockStatus.find(status => status.id == id) || {} as TOrderStockStatus

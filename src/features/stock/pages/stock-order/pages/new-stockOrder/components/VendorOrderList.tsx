@@ -2,10 +2,8 @@ import { PiBuildingOffice } from "react-icons/pi";
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button";
 import { BiDotsHorizontalRounded } from "react-icons/bi";
-import { UseStockOrderContext } from "../hooks/useNewStockOrder";
 
 export function VendorOrderList({className, ...props}: React.ComponentProps<'div'>) {
-    const {state} = UseStockOrderContext()
 
     return (
         <div {...props} className={className + " flex w-full md:flex-col items-center rounded md:rounded-md gap-1 md:h-full"}>

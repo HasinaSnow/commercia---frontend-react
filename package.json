@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/HasinaSnow/commercia---frontend-react.git",
+  "homepage": "https://HasinaSnow.github.io/commercia---frontend-react.git",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

@@ -4,7 +4,7 @@ import App from "./App";
 
 export const AppRoutes = createBrowserRouter([
     {
-      path: '',
+      path: '/commercia---frontend-react',
       Component: App,
       children: LayoutRoutes
     }

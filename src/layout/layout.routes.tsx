@@ -22,7 +22,7 @@ export const LayoutRoutes: RouteObject[] = [
         Component: Auth
     },
     {
-        path: '/Commercia',
+        path: '/app',
         Component: Main,
         children: [
             {

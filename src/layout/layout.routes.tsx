@@ -18,10 +18,11 @@ export const LayoutRoutes: RouteObject[] = [
     },
     { 
         path: 'auth',
+        loader: () => changeDocTitle('Commercia | Auth'),
         Component: Auth
     },
     {
-        path: '/app',
+        path: '/Commercia',
         Component: Main,
         children: [
             {
@@ -30,7 +31,7 @@ export const LayoutRoutes: RouteObject[] = [
             },
             {
                 path: 'dash',
-                loader: () => changeDocTitle('App | Dashboard'),
+                loader: () => changeDocTitle('Commercia | Dashboard'),
                 Component: Dashboard,
                 children: DashboardRoutes,
                 handle: {
@@ -40,7 +41,7 @@ export const LayoutRoutes: RouteObject[] = [
             },
             {
                 path: 'product',
-                loader: () => changeDocTitle('App | Product'),
+                loader: () => changeDocTitle('Commercia | Product'),
                 handle: {
                     title: 'Product',
                     description: 'Catalog Management & Details'
@@ -51,7 +52,7 @@ export const LayoutRoutes: RouteObject[] = [
             {
                 path: 'stock',
                 Component: Stock,
-                loader: () => changeDocTitle('App | Stock'),
+                loader: () => changeDocTitle('Commercia | Stock'),
                 children: StockRoutes,
                 handle: {
                     title: 'Stock',
@@ -60,7 +61,7 @@ export const LayoutRoutes: RouteObject[] = [
             },
             {
                 path: 'order',
-                loader: () => changeDocTitle('App | Order'),
+                loader: () => changeDocTitle('Commercia | Order'),
                 Component: Order,
                 children: OrderRoutes,
                 handle: {

@@ -9,7 +9,7 @@ export function HeaderPageInfo() {
     if(!pageInfo) return null
 
     return <div>
-        <h2 className="text-lg font-bold line-clamp-1">{pageInfo.title} blejlk</h2>
+        <h2 className="text-lg font-bold line-clamp-1">{pageInfo.title}</h2>
         <p className="text-sm hidden md:block font-light text-muted-foreground">{pageInfo.description}</p>
     </div>
 }

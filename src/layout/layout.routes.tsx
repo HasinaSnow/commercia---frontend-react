@@ -35,7 +35,7 @@ export const LayoutRoutes: RouteObject[] = [
                 children: DashboardRoutes,
                 handle: {
                     title: 'Dashboard',
-                    description: 'lorem ipsum dolor sit amet'
+                    description: 'Commercial Operations Summary'
                 },
             },
             {
@@ -43,7 +43,7 @@ export const LayoutRoutes: RouteObject[] = [
                 loader: () => changeDocTitle('App | Product'),
                 handle: {
                     title: 'Product',
-                    description: 'lorem ipsum dolor sit amet'
+                    description: 'Catalog Management & Details'
                 },
                 Component: Product,
                 children: ProductRoutes
@@ -55,7 +55,7 @@ export const LayoutRoutes: RouteObject[] = [
                 children: StockRoutes,
                 handle: {
                     title: 'Stock',
-                    description: 'lorem ipsum dolor sit amet'
+                    description: 'Inventory Levels & Availability'
                 },
             },
             {
